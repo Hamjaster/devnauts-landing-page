@@ -20,18 +20,17 @@ export function LoadingScreen({ isLoading }: LoadingScreenProps) {
         >
           <div className="text-center">
             {/* Animated Logo */}
-            <motion.div
+            {/* <motion.div
               className="relative w-24 h-24 mx-auto mb-8"
               animate={{ rotate: 360 }}
               transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
             >
-              {/* Outer ring */}
+             
               <div 
                 className="absolute inset-0 rounded-full border-2"
                 style={{ borderColor: `${PURPLE}50` }}
               />
-              
-              {/* Animated gradient ring */}
+             
               <motion.div
                 className="absolute inset-2 rounded-full"
                 style={{
@@ -43,7 +42,7 @@ export function LoadingScreen({ isLoading }: LoadingScreenProps) {
                 transition={{ duration: 2, repeat: Infinity, ease: 'linear' }}
               />
               
-              {/* Center icon */}
+             
               <div className="absolute inset-0 flex items-center justify-center">
                 <motion.div
                   animate={{ scale: [1, 1.1, 1] }}
@@ -57,7 +56,7 @@ export function LoadingScreen({ isLoading }: LoadingScreenProps) {
                   </svg>
                 </motion.div>
               </div>
-            </motion.div>
+            </motion.div> */}
 
             {/* Brand name */}
             <motion.h2
