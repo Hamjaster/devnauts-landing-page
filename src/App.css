@@ -1,0 +1,108 @@
+/* Keyframes for animations */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Utility classes */
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease infinite;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #46efef, #885ede);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #885ede, #46efef);
+}
+
+/* Selection styling */
+::selection {
+  background: #885ede;
+  color: white;
+}
+
+/* Glass morphism effect utility */
+.glass {
+  background: rgba(10, 10, 26, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Glow effects - Updated with new theme colors */
+.glow-purple {
+  box-shadow: 0 0 20px rgba(136, 94, 222, 0.3), 0 0 40px rgba(136, 94, 222, 0.1);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(70, 239, 239, 0.3), 0 0 40px rgba(70, 239, 239, 0.1);
+}
+
+/* Text glow */
+.text-glow-purple {
+  text-shadow: 0 0 10px rgba(136, 94, 222, 0.5), 0 0 20px rgba(136, 94, 222, 0.3);
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 10px rgba(70, 239, 239, 0.5), 0 0 20px rgba(70, 239, 239, 0.3);
+}
